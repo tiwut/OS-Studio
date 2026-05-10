@@ -1,0 +1,6 @@
+{
+  "name": "OS-Studio",
+  "description": "A powerful IDE for OS and low-level development featuring integrated build systems, dependency management, and a native terminal experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
