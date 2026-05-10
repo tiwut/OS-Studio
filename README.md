@@ -12,6 +12,10 @@ A web-based and native desktop Integrated Development Environment (IDE) tailored
 - **Command Palette**: Quick actions (`Ctrl+Shift+P`) for building, cleaning, and testing your kernel.
 - **Native Launcher**: A lightweight C++ Qt6 wrapper to run the studio as a standalone desktop application.
 
+## Documentation
+
+For full documentation, including detailed installation steps, features breakdown, and QEMU configuration, please visit the [OS-Studio Wiki](https://github.com/tiwut/OS-Studio/wiki).
+
 ![Screenshot](Screenshot.png)
 
 ## Getting Started (Web/Node)
