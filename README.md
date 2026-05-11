@@ -1,5 +1,7 @@
 # OS-Studio
 
+![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey)
+
 A web-based and native desktop Integrated Development Environment (IDE) tailored for OS Development.
 
 ## Features
